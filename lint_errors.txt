@@ -1,0 +1,5 @@
+The number of diagnostics exceeds the limit allowed. Use --max-diagnostics to increase it.
+Diagnostics not shown: 2021.
+Checked 14 files in 3s. No fixes applied.
+Found 2035 errors.
+Found 6 infos.
