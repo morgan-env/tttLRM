@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.5",
+    "ultracite": "^7.2.5"
+  },
+  "scripts": {
+    "check": "ultracite check",
+    "fix": "ultracite fix"
+  }
+}
